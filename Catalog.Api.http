@@ -1,6 +1,6 @@
-@Catalog.Api_HostAddress = http://localhost:5101
+@SahilCatalogApi_HostAddress = http://localhost:5101
 
-GET {{Catalog.Api_HostAddress}}/weatherforecast/
+GET {{SahilCatalogApi_HostAddress}}/api/products/health
 Accept: application/json
 
 ###

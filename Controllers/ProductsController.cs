@@ -1,7 +1,7 @@
-﻿using Catalog.Api.Models;
-using Catalog.Api.Repositories;
+﻿using Sahil.Catalog.Api.Models;
+using Sahil.Catalog.Api.Repositories;
 using Microsoft.AspNetCore.Mvc;
-namespace Catalog.Api.Controllers;
+namespace Sahil.Catalog.Api.Controllers;
 [ApiController]
 [Route("api/products")]
 public class ProductsController : ControllerBase

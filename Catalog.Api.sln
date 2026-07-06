@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.37411.7 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalog.Api", "Catalog.Api.csproj", "{2876BB9C-2E54-4857-A7B5-49A3526A9C0F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sahil.Catalog.Api", "Catalog.Api.csproj", "{2876BB9C-2E54-4857-A7B5-49A3526A9C0F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalog.Api.Tests", "..\Catalog.Api.Tests\Catalog.Api.Tests.csproj", "{218C79EF-ADB8-4EE3-8CA4-F8F8613ABFCD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sahil.Catalog.Api.Tests", "Catalog.Api.Tests\Catalog.Api.Tests.csproj", "{218C79EF-ADB8-4EE3-8CA4-F8F8613ABFCD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

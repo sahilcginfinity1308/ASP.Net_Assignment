@@ -1,5 +1,5 @@
-﻿using Catalog.Api.Models;
-namespace Catalog.Api.Repositories;
+﻿using Sahil.Catalog.Api.Models;
+namespace Sahil.Catalog.Api.Repositories;
 
 public interface IProductRepository
 {

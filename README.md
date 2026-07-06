@@ -1,13 +1,31 @@
-<img width="1872" height="875" alt="image" src="https://github.com/user-attachments/assets/8ba3bd74-9f1a-41f8-bae5-2d4f02aa805f" />
-<img width="1876" height="826" alt="image" src="https://github.com/user-attachments/assets/19237ab2-1d70-4a31-94f5-107e9874d423" />
-<img width="1848" height="622" alt="image" src="https://github.com/user-attachments/assets/10ae4be1-705c-4103-ae1b-a09c5cfa607f" />
-<img width="1875" height="756" alt="image" src="https://github.com/user-attachments/assets/6981ee15-ee55-41ee-9269-c65bd35909f9" />
-<img width="1857" height="642" alt="image" src="https://github.com/user-attachments/assets/98d072f9-6058-4891-bb63-3006cea75f6e" />
-<img width="1893" height="770" alt="image" src="https://github.com/user-attachments/assets/ed445d53-bc99-4012-b599-0c47c49a3e66" />
-<img width="1887" height="678" alt="image" src="https://github.com/user-attachments/assets/c263683a-e808-4d23-b9c5-6fe7d7ed8a77" />
-<img width="1867" height="642" alt="image" src="https://github.com/user-attachments/assets/d8da9627-b86a-4a9d-bf9f-30e40962fc75" />
-<img width="1862" height="560" alt="image" src="https://github.com/user-attachments/assets/fe670f1f-00a7-4e72-b3d3-64928a42f327" />
-<img width="1870" height="468" alt="image" src="https://github.com/user-attachments/assets/bc50a558-be00-4fe4-990a-3b4907bffbef" />
-<img width="1867" height="553" alt="image" src="https://github.com/user-attachments/assets/e8552689-674a-4339-b243-c24b506fa107" />
-<img width="1858" height="509" alt="image" src="https://github.com/user-attachments/assets/57cc9b0f-2883-4b6c-83bd-937d052a4e4c" />
-<img width="1856" height="660" alt="image" src="https://github.com/user-attachments/assets/518a9eb5-4699-43c8-b3e5-e8dcb4202f22" />
+# Sahil Catalog API
+
+An ASP.NET Core Web API project built for product catalog CRUD operations.
+
+## Highlights
+
+- Clean layered structure with `Controllers`, `Models`, `Repositories`, and `Options`
+- In-memory repository for fast learning and local development
+- Swagger UI enabled for quick API testing
+- Health endpoint for basic API status checks
+
+## Endpoints
+
+- `GET /api/products`
+- `GET /api/products/{id}`
+- `POST /api/products`
+- `PUT /api/products/{id}`
+- `DELETE /api/products/{id}`
+- `GET /api/products/health`
+
+## Run Locally
+
+```bash
+dotnet restore
+dotnet run
+```
+
+Then open Swagger at:
+
+- `http://localhost:5101/swagger`
+- `https://localhost:7119/swagger`

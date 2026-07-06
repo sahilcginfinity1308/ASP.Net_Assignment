@@ -1,7 +1,7 @@
-﻿using Catalog.Api.Models;
-namespace Catalog.Api.Repositories;
+﻿using Sahil.Catalog.Api.Models;
+namespace Sahil.Catalog.Api.Repositories;
 
-public class ProductReository : IProductRepository
+public class ProductRepository : IProductRepository
 {
     private readonly Dictionary<int, Product> products = new();
     private int nextId = 1;

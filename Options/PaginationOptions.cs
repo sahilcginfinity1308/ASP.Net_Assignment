@@ -1,4 +1,4 @@
-﻿namespace Catalog.Api.Options;
+﻿namespace Sahil.Catalog.Api.Options;
 
 public class PaginationOptions
 {

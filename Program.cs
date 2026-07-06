@@ -1,11 +1,11 @@
-using Catalog.Api.Repositories;
-using Catalog.Api.Options;
+using Sahil.Catalog.Api.Repositories;
+using Sahil.Catalog.Api.Options;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddControllers();
-builder.Services.AddSingleton<IProductRepository, ProductReository>();
+builder.Services.AddSingleton<IProductRepository, ProductRepository>();
 builder.Services.Configure<PaginationOptions>(builder.Configuration);
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
