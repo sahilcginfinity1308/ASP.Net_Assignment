@@ -29,3 +29,33 @@ Then open Swagger at:
 
 - `http://localhost:5101/swagger`
 - `https://localhost:7119/swagger`
+
+## Swagger Screenshots
+
+### API Overview
+
+![Swagger Overview](docs/screenshots/swagger-overview.png)
+
+### GET /api/products
+
+![GET Products](docs/screenshots/swagger-get-products.png)
+
+### POST /api/products
+
+![POST Products](docs/screenshots/swagger-post-products.png)
+
+### GET /api/products/{id}
+
+![GET Product By Id](docs/screenshots/swagger-get-product-by-id.png)
+
+### PUT /api/products/{id}
+
+![PUT Product](docs/screenshots/swagger-put-product.png)
+
+### DELETE /api/products/{id}
+
+![DELETE Product](docs/screenshots/swagger-delete-product.png)
+
+### GET /api/products/health
+
+![Health Endpoint](docs/screenshots/swagger-health.png)
